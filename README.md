@@ -7,7 +7,7 @@ I would rather read the documentation than watch a video 😅.
 ## 🔥 My stats:
 
 <p>
-  <img height="180em" src="https://github-readme-stats-mabel-samuels-projects.vercel.app/api?username=MabelSamuel&show_icons=true&theme=dark&hide_border=true&count_private=true&private_contributions=true&include_all_commits=true" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=MabelSamuel&show_icons=true&theme=dark&hide_border=true&count_private=true&private_contributions=true&include_all_commits=true" />
 </p>
 
 <!-- ![Mabel's GitHub Stats](./assets/github-stats.svg) -->
@@ -15,7 +15,7 @@ I would rather read the documentation than watch a video 😅.
 [![GitHub Streak](https://github-readme-stats.vercel.app/api?username=MabelSamuel&show_icons=true&theme=dark)](https://github-readme-stats.vercel.app/api?username=MabelSamuel&show_icons=true&theme=dark)<br> 
 --->
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=MabelSamuel&exclude_days=Sun%2CSat)](https://git.io/streak-stats)<br>
-[![GitHub Streak](https://github-readme-stats-mabel-samuels-projects.vercel.app/api/top-langs/?username=MabelSamuel&langs_count=10&layout=compact)](https://github-readme-stats.vercel.app)
+[![GitHub Streak](https://github-stats-extended.vercel.app/api/top-langs/?username=MabelSamuel&langs_count=10&layout=compact)](https://github-stats-extended.vercel.app)
 
 <!---
 MabelSamuel/MabelSamuel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
